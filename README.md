@@ -1,4 +1,4 @@
-# 😃 Hi Everyone~I am Yuan Jack Yao
+# 💡 Hi Everyone~I am Yuan Jack Yao
 #### You can call me Yuan, Jack, or any of these 7 __nonempty__ "subsequences" 😄
 
 [![Portfolio](https://img.shields.io/badge/🏔️Faraway's_Way-Portfolio-red?style=for-the-badge&logo=github-pages&logoColor=white)](https://starsexpress.github.io/Faraway-s-Way/)
@@ -33,7 +33,8 @@
 
 * Graduate TA — CS 6604 Conversational AI
   - Voice Agent: EOS → ASR → LLM → TTS of 4% ASR word error rate
-  - EOS-to-first-audio: p50 ≤ 275 ms & p95 ≤ 417 ms vs. 800 ms benchmark
+  - TTFA: p50 ≤ 275 ms & p95 ≤ 417 ms vs. 800 ms benchmark
+  - Plugins: files leak guard | loops stop-hook gate | sandbox test
   - AI Harness: designed auto evals to separate submissions quality
   - RAG with cross-session memory | LoRA SFT | DPO
 
@@ -66,11 +67,11 @@
 
 ## 🧑🏻‍💻 Tech Bag 🛠
 
-#### 🪄 Gen AI & Agents
+#### 🪄 Agents & LLMs
 
 [![🪄 Gen AI & ML](https://skillicons.dev/icons?i=pytorch,python,tensorflow)](https://skillicons.dev)
 
-Also: Harness · RAG · SFT · DPO · Hugging Face · Keras
+Also: Harness · Loops · Plugins · RAG · SFT · DPO · Hugging Face · Keras
 
 #### 🏎️ Automation & CI/CD
 
