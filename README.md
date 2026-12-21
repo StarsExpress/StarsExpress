@@ -6,8 +6,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Yuan-Jack-Yao)
 [![Email](https://img.shields.io/badge/Email-yyao411@gatech.edu-7C3AED?style=flat&logo=gmail&logoColor=white)](mailto:yyao411@gatech.edu)
 
----
-
 ## 🔌 Plugins: The Makeup Kit 💄
 
 Guardrails & skills to enforce and guide coding agents.
@@ -67,8 +65,6 @@ Guardrails & skills to enforce and guide coding agents.
 </tr>
 </table>
 
----
-
 ## 📚 Hobbies ➡️ Products 🏹
 
 <table>
@@ -77,8 +73,6 @@ Guardrails & skills to enforce and guide coding agents.
 <tr><td align="center"><a href="https://www.jack-s-onlineblackjack.com"><img src="assets/monkeyjob-logo.png" width="128" height="128" alt="MonkeyJOB logo"></a></td><td><a href="https://www.jack-s-onlineblackjack.com">🎰MonkeyJOB: Jack's Online Blackjack</a><ul><li>Casino-style Blackjack</li><li><a href="https://github.com/StarsExpress/MonkeyJOB/blob/main/PWA.md">iOS • Android • macOS • Windows</a></li><li><a href="https://github.com/StarsExpress/MonkeyJOB">Repo</a></li></ul></td><td><ul><li>Splits capped at 3 (4 hands); hand, judge and tracker logic in separate modules.</li><li>Per-player sessions; idle ones evicted after 30 minutes.</li><li>Unit, component and integration tests, each with its own CI workflow.</li></ul></td><td>Python • FastAPI • JavaScript • CSS • HTML • Pytest • GitHub Actions • Railway</td></tr>
 <tr><td align="center"><a href="https://starsexpress.github.io/SkyHorse/"><img src="assets/skyhorse-logo.png" width="128" height="128" alt="SkyHorse logo"></a></td><td><a href="https://starsexpress.github.io/SkyHorse/">🏇天码行空 • SkyHorse</a><ul><li>Chinese-English bilingual DSA tech blog: 27 LeetCode Hard tutorials</li><li><a href="https://github.com/StarsExpress/SkyHorse">Repo</a></li></ul></td><td><ul><li>Python generators build the problem index and sidebar from docs.</li><li>English and Simplified Chinese locales, LaTeX via KaTeX.</li><li>Every tutorial ships Python, C++ and an efficiency chart.</li></ul></td><td>Docusaurus • React • TypeScript • KaTeX • Python • C++ • GitHub Actions</td></tr>
 </table>
-
----
 
 ## 🧸 So Far 🛤️
 
@@ -105,8 +99,6 @@ Guardrails & skills to enforce and guide coding agents.
 
 * School of Computational Science & Engineering
 
----
-
 ## 🍎 Open Source Contributions 🍇
 
 | Project | Contribution | Merged PRs |
@@ -115,8 +107,6 @@ Guardrails & skills to enforce and guide coding agents.
 | <a href="https://github.com/pydantic/pydantic-ai"><b>Pydantic AI</b></a><br><sub>Agentic AI Framework</sub><br><img src="https://img.shields.io/github/stars/pydantic/pydantic-ai?style=flat&label=Stars&color=FFD700&labelColor=2EA043" alt="Pydantic AI stars"> <img src="https://img.shields.io/github/forks/pydantic/pydantic-ai?style=flat&label=Forks&color=C0C0C0&labelColor=2EA043" alt="Pydantic AI forks"> | <ul><li>Unified API errors handling pattern across Google &amp; Cohere embedding models by extracting shared context managers. (<a href="https://github.com/pydantic/pydantic-ai/pull/8155">#8155</a>, <a href="https://github.com/pydantic/pydantic-ai/pull/8213">#8213</a>)</li></ul> | <a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr+is%3Amerged+author%3AStarsExpress">2</a> |
 | <a href="https://github.com/doocs/leetcode"><b>LeetCode Wiki</b></a><br><sub>DSA Library</sub><br><img src="https://img.shields.io/github/stars/doocs/leetcode?style=flat&label=Stars&color=FFD700&labelColor=2EA043" alt="LeetCode Wiki stars"> <img src="https://img.shields.io/github/forks/doocs/leetcode?style=flat&label=Forks&color=C0C0C0&labelColor=2EA043" alt="LeetCode Wiki forks"> | <ul><li>Added optimal solutions and tutorials for hard problems.</li></ul> | <a href="https://github.com/doocs/leetcode/pulls?q=is%3Apr+is%3Amerged+author%3AStarsExpress">10</a> |
 | <a href="https://github.com/TheAlgorithms/Python"><b>The Algorithms</b></a><br><sub>Algorithms Tutorials</sub><br><img src="https://img.shields.io/github/stars/TheAlgorithms/Python?style=flat&label=Stars&color=FFD700&labelColor=2EA043" alt="The Algorithms stars"> <img src="https://img.shields.io/github/forks/TheAlgorithms/Python?style=flat&label=Forks&color=C0C0C0&labelColor=2EA043" alt="The Algorithms forks"> | <ul><li><a href="https://thealgorithms.github.io/Python/autoapi/data_structures/stacks/kth_next_greater_element/index.html">Generalized optimal Kth next greater element method</a> at $O(k \times n)$ time complexity. (<a href="https://github.com/TheAlgorithms/Python/pull/14728">#14728</a>)</li></ul> | <a href="https://github.com/TheAlgorithms/Python/pulls?q=is%3Apr+is%3Amerged+author%3AStarsExpress">1</a> |
-
----
 
 ## 🧑🏻‍💻 Tech Bag 🛠
 
