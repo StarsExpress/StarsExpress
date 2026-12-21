@@ -1,0 +1,15 @@
+# macOS.
+.DS_Store
+
+# JetBrains IDE.
+.idea/
+
+# Python caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Contour agent scratch space (work.dir in `.contour/policy.toml`).
+.contour/work/
