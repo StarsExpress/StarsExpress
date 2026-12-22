@@ -1,5 +1,8 @@
 # 💡Yuan Jack Yao
-#### Call me Yuan, Jack, or any of these 7 __nonempty__ "subsequences" 😄
+
+Call me Yuan, Jack, or any of these 7 __nonempty__ "subsequences" 😄
+
+### AI Harness • Agent Plugins • Product Deployment
 
 [![Portfolio](https://img.shields.io/badge/🏔️Faraway's_Way-Portfolio-red?style=for-the-badge&logo=github-pages&logoColor=white)](https://starsexpress.github.io/Faraway-s-Way/)
 
@@ -8,7 +11,7 @@
 
 ## 🔌 Plugins: The Makeup Kit 💄
 
-Guardrails & skills to enforce and guide coding agents.
+Guardrails & skills to enforce and guide AI Agents.
 
 <table>
 <tr>
@@ -76,7 +79,7 @@ Guardrails & skills to enforce and guide coding agents.
 
 ## 🧸 So Far 🛤️
 
-#### 🖥️ At Companies
+### 🖥️ At Companies
 
 * Prev. Summer DS III Intern @ Walmart
   - Sam's Club AI Acceleration Team
@@ -88,7 +91,7 @@ Guardrails & skills to enforce and guide coding agents.
   - Client-facing product delivery
   - NLP | Time Series | DBSCAN | Linux
 
-#### 🏫 At Georgia Tech
+### 🏫 At Georgia Tech
 
 * Graduate TA — CS 6604 Conversational AI
   - Voice Agent: EOS → ASR → LLM → TTS of 4% ASR word error rate
@@ -110,7 +113,7 @@ Guardrails & skills to enforce and guide coding agents.
 
 ## 🧑🏻‍💻 Tech Bag 🛠
 
-#### 🪄 Agents & LLMs
+### 🪄 Agents & LLMs
 
 <p>
 <img src="assets/tech/plugins.svg" height="48" alt="Agent Plugins">
@@ -123,7 +126,7 @@ Guardrails & skills to enforce and guide coding agents.
 
 Also: Loops • Hugging Face • Milvus • TensorFlow • Keras
 
-#### 🏎️ Build & Ship
+### 🏎️ Build & Ship
 
 [![🏎️ Build & Ship](https://skillicons.dev/icons?i=github,linux,docker,kubernetes,fastapi,javascript,azure,postgres)](https://skillicons.dev)
 
